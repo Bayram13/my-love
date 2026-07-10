@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ad Günün Mübarək, Sevgilim! ♥</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Həyatımın ən özəl insanı üçün xüsusi olaraq hazırlanmış ad günü təbriki və sürpriz saytı.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Particle Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Intro Screen (Locks display until user interacts, satisfying browser Audio restrictions) -->
+  <div id="intro-screen">
+    <div class="intro-heart-container">
+      <i class="fa-solid fa-heart heart-pulse"></i>
+    </div>
+    <div class="intro-text-wrapper">
+      <h2 class="intro-title">Sənin üçün özəl bir sürpriz...</h2>
+      <p class="intro-subtitle">Bu gün həyatımdakı ən gözəl insanın doğulduğu gündür. Sürprizi açmaq üçün yuxarıdakı ürəyə toxun.</p>
+      <div class="click-hint">Kliklə və Başla</div>
+    </div>
+  </div>
+
+  <!-- Main Website Content -->
+  <main>
+    
+    <!-- Section 1: Welcome & Romantic Poem -->
+    <section id="hero" class="glass-card hero-card">
+      <p class="hero-tagline">Həyatımın ən özəl gününə xoş gəldin...</p>
+      <h1 class="hero-heading">Ad Günün Mübarək,<br>Sevgilim!</h1>
+      <p class="poem-content">
+        Sən mənim ömrümün ən gözəl çağı,
+        Könlümün baharı, sevgi budağı.
+        Hər anım səninlə nurlu, işıqlı,
+        Həyatım səninlə gözəl, yaraşıqlı.
+
+        Yaxşı ki varsan, yaxşı ki həyatımdasan!
+      </p>
+    </section>
+
+    <!-- Section 2: Interactive Cake -->
+    <section id="cake-section">
+      <h2 class="section-title">Bir Arzu Tut və Şamları Üfür</h2>
+      <p class="section-desc">Hər bir şamın üzərinə klikləyərək onları söndür və ürəyində ən gözəl arzunu tut.</p>
+      
+      <div class="cake-container">
+        <div class="cake-box">
+          <div class="candles-row">
+            <div class="candle" id="candle-1">
+              <div class="candle-wick"></div>
+              <div class="flame"></div>
+            </div>
+            <div class="candle" id="candle-2">
+              <div class="candle-wick"></div>
+              <div class="flame"></div>
+            </div>
+            <div class="candle" id="candle-3">
+              <div class="candle-wick"></div>
+              <div class="flame"></div>
+            </div>
+          </div>
+          <div class="cake"></div>
+          <div class="cake-stand"></div>
+        </div>
+        
+        <div class="cake-instruction">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> Şamlara kliklə...
+        </div>
+
+        <!-- Wishes Letter (Hidden initially, shown after candles are blown out) -->
+        <div class="glass-card wishes-card">
+          <h3 class="wishes-title">Mənim Sənə Arzularım... ♥</h3>
+          <p class="wishes-text">
+            Arzu edirəm ki, üzündəki o möhtəşəm gülüş heç vaxt solmasın. Yeni yaşında bütün arzuların, xəyalların gerçəkləşsin. Birlikdə sevgi dolu, xoşbəxt, firavan və əl-ələ keçirəcəyimiz uzun illərimiz olsun. Sən hər şeyin ən gözəlinə layiqsən!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Reasons I Love You -->
+    <section id="reasons-section">
+      <h2 class="section-title">Səni Sevmək Üçün Səbəblər</h2>
+      <p class="section-desc">Səni niyə sevirəm? Səbəblər bitməz, amma bəzilərini səninlə bölüşmək istədim. Öyrənmək üçün kartların üzərinə kliklə:</p>
+      
+      <div class="reasons-container">
+        <!-- Card 1 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">01</span>
+              <span>Gülüşün</span>
+              <div class="card-hint">Kliklə</div>
+            </div>
+            <div class="flip-card-back">
+              <p class="reason-text">Dünyanın ən gözəl, ən səmimi gülüşünə sahib olduğun və mənim dünyamı işıqlandırdığın üçün.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">02</span>
+              <span>Dəstəyin</span>
+              <div class="card-hint">Kliklə</div>
+            </div>
+            <div class="flip-card-back">
+              <p class="reason-text">Hər anımda, hər çətinliyimdə mənim yanımda olub mənə güc verdiyin üçün.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">03</span>
+              <span>Hüzurun</span>
+              <div class="card-hint">Kliklə</div>
+            </div>
+            <div class="flip-card-back">
+              <p class="reason-text">Sənin yanında olanda hiss etdiyim o dərin dinclik və təhlükəsizlik hissi üçün.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">04</span>
+              <span>Ürəyin</span>
+              <div class="card-hint">Kliklə</div>
+            </div>
+            <div class="flip-card-back">
+              <p class="reason-text">Həyata baxışındakı o zəriflik, insanlara olan mehribanlığın və o təmiz qəlbin üçün.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">05</span>
+              <span>Dəyərin</span>
+              <div class="card-hint">Kliklə</div>
+            </div>
+            <div class="flip-card-back">
+              <p class="reason-text">Məni olduğum kimi qəbul edib, sevdiyin və mənə özümü dünyanın ən şanslı insanı hiss etdirdiyin üçün.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">06</span>
+              <span>Gələcəyimiz</span>
+              <div class="card-hint">Kliklə</div>
+            </div>
+            <div class="flip-card-back">
+              <p class="reason-text">Səninlə birlikdə gələcəyə baxdıqda gördüyüm o gözəl ümidlər, xəyallar və xoşbəxt günlər üçün.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Virtual Gift Box -->
+    <section id="gift-section">
+      <h2 class="section-title">Sənə Özəl Virtual Hədiyyəm</h2>
+      <p class="section-desc">Kiçik bir sürpriz də burada gizlənib. Hədiyyəni açmaq üçün qutunun üzərinə kliklə:</p>
+      
+      <div class="gift-wrapper">
+        <div class="gift-box-3d">
+          <div class="gift-side front"></div>
+          <div class="gift-side back"></div>
+          <div class="gift-side left"></div>
+          <div class="gift-side right"></div>
+          <div class="gift-side top"></div>
+          <div class="gift-side bottom"></div>
+          <div class="gift-bow"></div>
+        </div>
+
+        <!-- The voucher gift card inside -->
+        <div class="gift-card">
+          <h4 class="gift-card-title"><i class="fa-solid fa-ticket-simple"></i> Hədiyyə Kuponu</h4>
+          <p class="gift-card-msg">
+            Bu kupon sənə sonsuz sevgi, qayğı, hər zaman səninlə olmağı vəd edir
+          </p>
+          <div class="gift-card-stamp"><i class="fa-solid fa-heart"></i> Səni çox sevirəm!</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Audio Control Widget -->
+  <div class="audio-control-widget">
+    <button class="audio-btn" aria-label="Musiqi Tənzimləyicisi">
+      <i class="fa-solid fa-compact-disc vinyl-spinner"></i>
+    </button>
+    <div class="audio-status-container">
+      <div class="audio-status-text">Sakit</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Sənə olan sonsuz sevgimlə hazırlanıb. Həmişəlik... ♥</p>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
